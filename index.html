@@ -2,6 +2,10 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>学習空間 歴史マスターテスト</title>
     <style>
         :root { 
@@ -86,6 +90,33 @@
 
         @media print { .no-print { display: none; } body { background: white; overflow: visible; padding: 0; } #out { display: flex !important; } @page { size: A4; margin: 0; } }
     </style>
+<style id="pale-check">/* 未選択は薄いブルー */
+input[type="checkbox"],input[type="radio"]{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:22px;height:22px;min-width:22px;padding:0;margin:0 4px 0 0;background:#e6f2fd;border:2px solid #9cc7ef;border-radius:4px;display:inline-grid;place-content:center;vertical-align:middle;cursor:pointer;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+input[type="radio"]{border-radius:50%}
+input[type="checkbox"]:checked,input[type="radio"]:checked,input[type="checkbox"]:indeterminate{background:#ad1457;border-color:#ad1457}
+input[type="checkbox"]:checked::after{content:"";width:6.2px;height:11.4px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+input[type="radio"]:checked::after{content:"";width:8.4px;height:8.4px;border-radius:50%;background:#fff}
+input[type="checkbox"]:indeterminate::after{content:"";width:11.0px;height:2.5px;background:#fff}
+</style>
+<style id="sp-view">/* スマホ表示（画面のみ・印刷は変えない） */
+@media screen and (max-width:700px){
+ body{height:auto;min-height:100vh;overflow:auto}
+ .ui-panel{height:auto;display:flex;flex-direction:column;padding:6px;gap:8px}
+ .action-section{border-right:0;border-bottom:2px solid var(--secondary)}
+ .side-btn{height:44px;font-size:16px}
+ .make-btn{height:60px;font-size:20px}
+ .setting-section,.table-wrapper{height:auto;overflow:visible;flex:none}
+ table{height:auto}
+ td,th{padding:3px 1px}
+ thead th:nth-child(1),.cat-cell{width:40px !important}
+ thead th:nth-child(2),.era-name-cell{width:118px !important}
+ .era-name-cell{white-space:normal}
+ th.lv-header{font-size:10px !important}
+ .lv-btn{font-size:9px}
+ input.tc{width:26px;height:26px;min-width:26px}
+ #out{zoom:.47}
+}
+</style>
 </head>
 <body>
 
