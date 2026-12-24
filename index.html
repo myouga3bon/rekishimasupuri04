@@ -273,8 +273,9 @@ function go() {
         const l3 = document.getElementById('c'+id+'L3').checked;
         
         let sub = [];
-        if (l1) sub = sub.concat(items.filter(m => m.v >= 3));
-        if (l2) sub = sub.concat(items.filter(m => (m.v == 1 || m.v == 2)));
+        // レベル１＝重要度2以上、レベル２＝重要度1、レベル３＝重要度なし（テストアプリと同じ）
+        if (l1) sub = sub.concat(items.filter(m => m.v >= 2));
+        if (l2) sub = sub.concat(items.filter(m => m.v == 1));
         if (l3) sub = sub.concat(items.filter(m => m.v == 0));
         
         if(sub.length > 0) selectedEraIds.add(id);
